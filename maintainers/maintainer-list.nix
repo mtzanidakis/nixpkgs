@@ -20647,6 +20647,11 @@
     githubId = 16356569;
     name = "Marcos Benevides";
   };
+  mtzanidakis = {
+    github = "mtzanidakis";
+    githubId = 1042548;
+    name = "Manolis Tzanidakis";
+  };
   mudmaster556 = {
     email = "mityakuz2308@gmail.com";
     github = "mudmaster556";
